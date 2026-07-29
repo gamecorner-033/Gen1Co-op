@@ -1,0 +1,6 @@
+return {
+  summary = "My 1st coop mod.",
+  author = "gamecorner33",
+  tags = { "beginner", "test" },
+  compat = { engine = ">=1.0.0 <2.0.0", modApi = 1 }
+}

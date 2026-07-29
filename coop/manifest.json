@@ -1,0 +1,12 @@
+{
+  "id": "co_op",
+  "name": "co_op",
+  "version": "1.0.0",
+  "entry": "main.lua",
+  "category": "GAMEPLAY",
+  "priority": 100,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "description": "Testing out Lua modding for the 2nd time."
+}
